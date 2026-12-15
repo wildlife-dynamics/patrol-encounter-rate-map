@@ -848,7 +848,7 @@ workflow:
       # The native map reads the grid from a GeoArrow parquet file with no
       # reprojection, so the grid (in the meshgrid's projected CRS) goes to
       # EPSG:4326 first. A group with no grid is skipped on both the gdf and the
-      # url side, so `groupbykey` drops it and the layer only sees complete pairs.
+      # url side, so the pair keeps it as a skip and its map shows an empty view.
       - name: Convert Encounter Rate Grid CRS
         id: rate_grid_crs
         task: convert_crs
@@ -875,7 +875,7 @@ workflow:
 
       - name: Combine Encounter Rate Grid and Data URL
         id: combine_rate_grid_and_url
-        task: groupbykey
+        task: groupbykey_passthrough_skip
         skipif:
           conditions:
             - never
