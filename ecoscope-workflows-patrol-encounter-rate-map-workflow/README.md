@@ -5,20 +5,21 @@
 
 ```yaml
 # fingerprint:
-artifacts_sha256_basic: c4f12e34a94fe3c757e06ff605563de6fda2c569943a4f51a9348882cef3e41e
-artifacts_sha256_strict: 374e5c4edaba0a4335a3c0f32ead365ee6085c65dc7131530cef6f18b3ab4f4d
+artifacts_sha256_basic: b05abc580f46d090e654680a108169342d52b7e1931571b8d6d8f86dbcf38e48
+artifacts_sha256_strict: 447dbf7bc471363824735ee6670a171c93778caf89ae18b5a8bab4120c2a2abd
 installed_requirements:
 - channel: https://repo.prefix.dev/ecoscope-workflows/
   name: ecoscope-platform
-  version: {version: ==2.39.4}
+  version: {version: ==2.49.1}
 - channel: conda-forge
   name: pydeck
   version: {version: ==0.9.2}
 params_sha256: c198f244511bd1bacc0eee871ff98cb79adc865007c9e74e49f48ada139d91ed
-spec_sha256: ceea3ee2459f85d7ad0b36e4fc5e833cf17f9c82945a3365241f6e83eabd8e07
+spec_sha256: f6fdf3d9554778f3f5d766221356af56f407a78031bc4cd6bbc30d7f48fb92d8
 
 ```
 
 # ecoscope-workflows-patrol-encounter-rate-map-workflow
 
 ![](graph.png)
+
